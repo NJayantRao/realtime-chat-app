@@ -4,7 +4,7 @@ const app = express();
 
 const port = process.env.PORT || 5000;
 
-app.get("/", async (_req: any, res: any) => {
+app.get("/", (_req: any, res: any) => {
   return res.status(200).json({ message: "Server up n running ..." });
 });
 
