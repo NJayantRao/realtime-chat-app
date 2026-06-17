@@ -6,7 +6,13 @@ const app: Express = express();
 
 app.use(
   cors({
-    origin: [process.env.CLIENT_URL!, "http://localhost:3000"],
+    origin: [
+      process.env.CLIENT_URL!,
+      process.env.EXPO_CLIENT_URL!,
+      "http://192.168.137.1:8081",
+      "http://localhost:3000",
+      "http://localhost:8081",
+    ],
     allowedHeaders: ["Content-Type", "Authorization"],
     methods: ["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
     credentials: true,
