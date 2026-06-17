@@ -1,13 +1,10 @@
 import express from "express";
+import type { Express } from "express";
 
-const app = express();
-
-const port = process.env.PORT || 5000;
+const app: Express = express();
 
 app.get("/", (_req: any, res: any) => {
   return res.status(200).json({ message: "Server up n running ..." });
 });
 
-app.listen(port, () => {
-  console.log(`Server running on port ${port}...`);
-});
+export default app;
